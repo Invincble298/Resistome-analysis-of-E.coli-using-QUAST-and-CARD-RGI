@@ -1,0 +1,428 @@
+Sample_ID,Gene,Drug Class,Detection,Tool
+EC00,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Perfect,CARD
+,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Strict,CARD
+,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Perfect,CARD
+,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,bacA,peptide antibiotic,Strict,CARD
+,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,Strict,CARD
+,emrB,fluoroquinolone antibiotic,Perfect,CARD
+,emrA,fluoroquinolone antibiotic,Strict,CARD
+,emrR,fluoroquinolone antibiotic,Perfect,CARD
+,acrD,aminoglycoside antibiotic,Perfect,CARD
+,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Perfect,CARD
+,emrK,tetracycline antibiotic,Strict,CARD
+,emrY,tetracycline antibiotic,Perfect,CARD
+,ArnT,peptide antibiotic,Strict,CARD
+,PmrF,peptide antibiotic,Strict,CARD
+,YojI,peptide antibiotic,Strict,CARD
+,mdtC,aminocoumarin antibiotic,Strict,CARD
+,mdtB,aminocoumarin antibiotic,Strict,CARD
+,mdtA,aminocoumarin antibiotic,Strict,CARD
+,ugd,peptide antibiotic,Strict,CARD
+,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,mdtH,fluoroquinolone antibiotic,Perfect,CARD
+,mdtG,phosphonic acid antibiotic,Perfect,CARD
+,msbA,nitroimidazole antibiotic,Perfect,CARD
+,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,kdpE,aminoglycoside antibiotic,Strict,CARD
+,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,vanG,glycopeptide antibiotic,Strict,CARD
+,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,EC-14,cephalosporin,Strict,CARD
+,eptA,peptide antibiotic,Strict,CARD
+,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,Perfect,CARD
+,tet(C),tetracycline antibiotic,Strict,CARD
+,tet(C),tetracycline antibiotic,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,Strict,CARD
+,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,,,,
+EC01,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Perfect,CARD
+,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Strict,CARD
+,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Perfect,CARD
+,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,bacA,peptide antibiotic,Strict,CARD
+,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,Strict,CARD
+,emrB,fluoroquinolone antibiotic,Perfect,CARD
+,emrA,fluoroquinolone antibiotic,Strict,CARD
+,emrR,fluoroquinolone antibiotic,Perfect,CARD
+,acrD,aminoglycoside antibiotic,Perfect,CARD
+,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Perfect,CARD
+,emrK,tetracycline antibiotic,Strict,CARD
+,emrY,tetracycline antibiotic,Perfect,CARD
+,ArnT,peptide antibiotic,Strict,CARD
+,PmrF,peptide antibiotic,Strict,CARD
+,YojI,peptide antibiotic,Strict,CARD
+,mdtC,aminocoumarin antibiotic,Strict,CARD
+,mdtB,aminocoumarin antibiotic,Strict,CARD
+,mdtA,aminocoumarin antibiotic,Strict,CARD
+,ugd,peptide antibiotic,Strict,CARD
+,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,mdtH,fluoroquinolone antibiotic,Perfect,CARD
+,mdtG,phosphonic acid antibiotic,Perfect,CARD
+,msbA,nitroimidazole antibiotic,Perfect,CARD
+,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,kdpE,aminoglycoside antibiotic,Strict,CARD
+,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,vanG,glycopeptide antibiotic,Strict,CARD
+,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,EC-14,cephalosporin,Strict,CARD
+,eptA,peptide antibiotic,Strict,CARD
+,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,Perfect,CARD
+,tet(C),tetracycline antibiotic,Strict,CARD
+,tet(C),tetracycline antibiotic,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,Strict,CARD
+,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,,,,
+EC02,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,Perfect,CARD
+,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,EC-14,cephalosporin,Strict,CARD
+,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,vanG,glycopeptide antibiotic,Strict,CARD
+,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,kdpE,aminoglycoside antibiotic,Strict,CARD
+,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,msbA,nitroimidazole antibiotic,Perfect,CARD
+,mdtG,phosphonic acid antibiotic,Perfect,CARD
+,mdtH,fluoroquinolone antibiotic,Perfect,CARD
+,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,ugd,peptide antibiotic,Strict,CARD
+,mdtA,aminocoumarin antibiotic,Strict,CARD
+,mdtB,aminocoumarin antibiotic,Strict,CARD
+,mdtC,aminocoumarin antibiotic,Strict,CARD
+,YojI,peptide antibiotic,Strict,CARD
+,PmrF,peptide antibiotic,Strict,CARD
+,ArnT,peptide antibiotic,Strict,CARD
+,emrY,tetracycline antibiotic,Perfect,CARD
+,emrK,tetracycline antibiotic,Strict,CARD
+,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Perfect,CARD
+,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,acrD,aminoglycoside antibiotic,Perfect,CARD
+,emrR,fluoroquinolone antibiotic,Perfect,CARD
+,emrA,fluoroquinolone antibiotic,Strict,CARD
+,emrB,fluoroquinolone antibiotic,Perfect,CARD
+,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,Strict,CARD
+,bacA,peptide antibiotic,Strict,CARD
+,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Perfect,CARD
+,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Strict,CARD
+,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Perfect,CARD
+,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,Strict,CARD
+,,,,
+EC03,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,eptA,peptide antibiotic,Strict,CARD
+,EC-14,cephalosporin,Strict,CARD
+,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,vanG,glycopeptide antibiotic,Strict,CARD
+,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,ArnT,peptide antibiotic,Strict,CARD
+,PmrF,peptide antibiotic,Strict,CARD
+,YojI,peptide antibiotic,Strict,CARD
+,mdtC,aminocoumarin antibiotic,Strict,CARD
+,mdtB,aminocoumarin antibiotic,Strict,CARD
+,mdtA,aminocoumarin antibiotic,Strict,CARD
+,ugd,peptide antibiotic,Strict,CARD
+,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,mdtH,fluoroquinolone antibiotic,Perfect,CARD
+,mdtG,phosphonic acid antibiotic,Perfect,CARD
+,msbA,nitroimidazole antibiotic,Perfect,CARD
+,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,kdpE,aminoglycoside antibiotic,Strict,CARD
+,emrY,tetracycline antibiotic,Perfect,CARD
+,emrK,tetracycline antibiotic,Strict,CARD
+,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Perfect,CARD
+,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,acrD,aminoglycoside antibiotic,Perfect,CARD
+,emrR,fluoroquinolone antibiotic,Perfect,CARD
+,emrA,fluoroquinolone antibiotic,Strict,CARD
+,emrB,fluoroquinolone antibiotic,Perfect,CARD
+,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,Strict,CARD
+,bacA,peptide antibiotic,Strict,CARD
+,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Perfect,CARD
+,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Strict,CARD
+,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Perfect,CARD
+,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,Perfect,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,Strict,CARD
+,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,,,,
+EC04,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Perfect,CARD
+,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Strict,CARD
+,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Perfect,CARD
+,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,bacA,peptide antibiotic,Strict,CARD
+,TolC,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,Strict,CARD
+,emrB,fluoroquinolone antibiotic,Perfect,CARD
+,emrA,fluoroquinolone antibiotic,Strict,CARD
+,emrR,fluoroquinolone antibiotic,Perfect,CARD
+,acrD,aminoglycoside antibiotic,Strict,CARD
+,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Perfect,CARD
+,emrK,tetracycline antibiotic,Strict,CARD
+,emrY,tetracycline antibiotic,Perfect,CARD
+,ArnT,peptide antibiotic,Strict,CARD
+,PmrF,peptide antibiotic,Strict,CARD
+,YojI,peptide antibiotic,Strict,CARD
+,mdtC,aminocoumarin antibiotic,Strict,CARD
+,mdtB,aminocoumarin antibiotic,Strict,CARD
+,mdtA,aminocoumarin antibiotic,Strict,CARD
+,ugd,peptide antibiotic,Strict,CARD
+,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,mdtH,fluoroquinolone antibiotic,Perfect,CARD
+,mdtG,phosphonic acid antibiotic,Strict,CARD
+,msbA,nitroimidazole antibiotic,Perfect,CARD
+,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,kdpE,aminoglycoside antibiotic,Strict,CARD
+,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,vanG,glycopeptide antibiotic,Strict,CARD
+,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,EC-14,cephalosporin,Strict,CARD
+,eptA,peptide antibiotic,Strict,CARD
+,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,Perfect,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,Strict,CARD
+,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,,,,
+EC05,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,eptA,peptide antibiotic,Strict,CARD
+,EC-14,cephalosporin,Strict,CARD
+,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,vanG,glycopeptide antibiotic,Strict,CARD
+,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,kdpE,aminoglycoside antibiotic,Strict,CARD
+,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,msbA,nitroimidazole antibiotic,Perfect,CARD
+,mdtG,phosphonic acid antibiotic,Perfect,CARD
+,mdtH,fluoroquinolone antibiotic,Perfect,CARD
+,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,ugd,peptide antibiotic,Strict,CARD
+,mdtA,aminocoumarin antibiotic,Strict,CARD
+,mdtB,aminocoumarin antibiotic,Strict,CARD
+,mdtC,aminocoumarin antibiotic,Strict,CARD
+,YojI,peptide antibiotic,Strict,CARD
+,PmrF,peptide antibiotic,Strict,CARD
+,ArnT,peptide antibiotic,Strict,CARD
+,emrY,tetracycline antibiotic,Perfect,CARD
+,emrK,tetracycline antibiotic,Strict,CARD
+,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Perfect,CARD
+,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,acrD,aminoglycoside antibiotic,Perfect,CARD
+,emrR,fluoroquinolone antibiotic,Perfect,CARD
+,emrA,fluoroquinolone antibiotic,Strict,CARD
+,emrB,fluoroquinolone antibiotic,Perfect,CARD
+,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,Strict,CARD
+,bacA,peptide antibiotic,Strict,CARD
+,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Perfect,CARD
+,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,Perfect,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,Strict,CARD
+,,,,
+EC06,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,eptA,peptide antibiotic,Strict,CARD
+,EC-14,cephalosporin,Strict,CARD
+,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,vanG,glycopeptide antibiotic,Strict,CARD
+,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,kdpE,aminoglycoside antibiotic,Strict,CARD
+,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,msbA,nitroimidazole antibiotic,Perfect,CARD
+,mdtG,phosphonic acid antibiotic,Strict,CARD
+,mdtH,fluoroquinolone antibiotic,Perfect,CARD
+,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,ugd,peptide antibiotic,Strict,CARD
+,mdtA,aminocoumarin antibiotic,Strict,CARD
+,mdtB,aminocoumarin antibiotic,Strict,CARD
+,mdtC,aminocoumarin antibiotic,Strict,CARD
+,YojI,peptide antibiotic,Strict,CARD
+,PmrF,peptide antibiotic,Strict,CARD
+,ArnT,peptide antibiotic,Strict,CARD
+,emrY,tetracycline antibiotic,Strict,CARD
+,emrK,tetracycline antibiotic,Strict,CARD
+,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Perfect,CARD
+,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,acrD,aminoglycoside antibiotic,Strict,CARD
+,emrR,fluoroquinolone antibiotic,Perfect,CARD
+,emrA,fluoroquinolone antibiotic,Strict,CARD
+,emrB,fluoroquinolone antibiotic,Perfect,CARD
+,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,Strict,CARD
+,TolC,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,bacA,peptide antibiotic,Strict,CARD
+,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Perfect,CARD
+,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Strict,CARD
+,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Perfect,CARD
+,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,Perfect,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,Strict,CARD
+,,,,
+EC07,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,eptA,peptide antibiotic,Strict,CARD
+,EC-14,cephalosporin,Strict,CARD
+,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,vanG,glycopeptide antibiotic,Strict,CARD
+,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,kdpE,aminoglycoside antibiotic,Strict,CARD
+,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,msbA,nitroimidazole antibiotic,Perfect,CARD
+,mdtG,phosphonic acid antibiotic,Perfect,CARD
+,mdtH,fluoroquinolone antibiotic,Perfect,CARD
+,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Perfect,CARD
+,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,ugd,peptide antibiotic,Strict,CARD
+,mdtA,aminocoumarin antibiotic,Strict,CARD
+,mdtB,aminocoumarin antibiotic,Strict,CARD
+,mdtC,aminocoumarin antibiotic,Strict,CARD
+,YojI,peptide antibiotic,Strict,CARD
+,PmrF,peptide antibiotic,Strict,CARD
+,ArnT,peptide antibiotic,Strict,CARD
+,emrY,tetracycline antibiotic,Perfect,CARD
+,emrK,tetracycline antibiotic,Strict,CARD
+,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Perfect,CARD
+,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,Strict,CARD
+,acrD,aminoglycoside antibiotic,Perfect,CARD
+,emrR,fluoroquinolone antibiotic,Perfect,CARD
+,emrA,fluoroquinolone antibiotic,Strict,CARD
+,emrB,fluoroquinolone antibiotic,Perfect,CARD
+,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,Strict,CARD
+,bacA,peptide antibiotic,Strict,CARD
+,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Perfect,CARD
+,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,Strict,CARD
+,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Perfect,CARD
+,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,Strict,CARD
+,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,Perfect,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,Strict,CARD
+,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,Strict,CARD
+,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,Strict,CARD
+,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,Strict,CARD
