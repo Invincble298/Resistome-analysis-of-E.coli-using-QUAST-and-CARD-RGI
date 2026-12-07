@@ -52,13 +52,13 @@ This project compares antimicrobial resistance (AMR) determinants across seven c
 ---
 
 ## Repository Contents
-* `metadata/genome_metadata.csv` — NCBI accession numbers, BioSample IDs, and strain details.
-* `workflow/analysis_notes.md` — Tool parameters, filtering rules, and curation notes.
-* `results/assembly_quality.csv` — QUAST assembly metrics across `EC01`–`EC07`.
-* `results/amr_gene_summary.csv` — Curated CARD RGI hits, drug classes, and presence/absence matrix.
-* `figures/genes_per_isolate.png` — Bar chart of unique AMR features detected per isolate.
-* `figures/gene_presence_absence_heatmap.png` — Heatmap of all 53 curated AMR determinants across isolates.
-* `report/final_report.pdf` — Complete project report with Methods, Results, Discussion, and References.
+* `Ecoli_Samples.xlsx` — NCBI accession numbers, BioSample IDs, and strain details.
+* `Analysis.md` — Tool parameters, filtering rules, and curation notes.
+* `Quast results(Sheet1) (1).csv` — QUAST assembly metrics across `EC01`–`EC07`.
+* `Curated_CARD(Sheet1) (1).csv,presence_absence_matrix (1).csv` — Curated CARD RGI hits, drug classes, and presence/absence matrix.
+* `corrected_fig1.png` — Bar chart of unique AMR features detected per isolate.
+* `corrected_figures.png` — Heatmap of all 53 curated AMR determinants across isolates.
+* `Resistome Analysis in different isolates of Escherichia coli_4.pdf` — Complete project report with Methods, Results, Discussion, and References.
 
 ---
 
